@@ -1,0 +1,5 @@
+{
+  "name": "FOIA Request Letter Generator",
+  "description": "A modern, professional web application to generate a formal, customizable Freedom of Information Act (FOIA) Request Letter template for US Federal agencies using a clean interface and pure JavaScript text generation.",
+  "requestFramePermissions": []
+}
