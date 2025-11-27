@@ -7,7 +7,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.x-06B6D4?logo=tailwindcss)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-**🚀 LIVE DEMO:** <a href="https://RequestLetter.doodax.com" target="_blank">RequestLetter.doodax.com</a>
+**🚀 LIVE DEMO:** <a href="https://doodax.com/tools/foia-request-letter-generator/index.html" target="_blank">doodax.com</a>
 
 ---
 
