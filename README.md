@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Foia Request Letter Generator Pro
-### *Modern, High-Performance JavaScript Solution & Developer Suite*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Foia%20Request%20Letter%20Gene&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Foia Request Letter Generator Pro Header Banner" />
+
+  <h1>🚀 Foia Request Letter Generator Pro</h1>
+  <p><em>Modern, High-Performance JavaScript Solution & Developer Suite</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge" alt="Language: TypeScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge" alt="Framework: JavaScript" /></a>
+    <a href="https://github.com/hsinidev/FOIA-Request-Letter-Generator-pro"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Foia Request Letter Generator Pro** is a production-grade **TypeScript** platform engineered for high reliability, clean architectural separation, and frictionless developer workflow.
@@ -25,6 +29,7 @@
 - **Production Ready**: Built-in error resilience, validation, and structured logging.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `TypeScript`
@@ -32,72 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# FOIA Request Letter Generator
-
-### Empowering Transparency with Privacy-First Technology.
-
-
-**🚀 LIVE DEMO:** <a href="https://doodax.com/tools/foia-request-letter-generator/index.html" target="_blank">doodax.com</a>
-
----
-
-**FOIA Request Letter Generator** is a modern, high-performance web application designed to democratize access to government information. It allows users to generate formal, legally structured Freedom of Information Act (FOIA) request letters for U.S. Federal agencies in seconds.
-
-Developed with a privacy-first architecture, all data processing occurs locally in the user's browser. No personal information is ever transmitted to a server.
-
-## 🌟 Key Features
-
-*   **Immersive Cosmic Interface**: Custom-built HTML5 Canvas particle engine with mouse-reactive parallax starfield and nebula.
-*   **Privacy-First Persistence**: Form data is saved locally to your browser storage, so you never lose your progress.
-*   **Smart Agency Database**: Pre-loaded addresses for major agencies like the DOJ, FBI, CIA, and DOD.
-*   **Professional Print Mode**: Dedicated print formatting allows for one-click physical document creation.
-*   **Compliance Ready**: Includes built-in logic for fee waiver justifications and expedited processing requests.
-*   **SEO Optimized**: Fully integrated with JSON-LD Schema, semantic HTML5, and high-performance metadata.
-*   **Responsive Design**: Flawless operation across desktop, tablet, and mobile devices.
-
-## 📂 Project Structure
-
-```text
-doodax-foia/
-├── public/
-│   ├── favicon.svg         # Brand Identity
-│   ├── robots.txt          # SEO Crawling Directives
-│   └── sitemap.xml         # Search Engine Map
-├── components/
-│   ├── FOIAGenerator.tsx   # Core Form Logic, Persistence & Print
-│   └── Layout.tsx          # UI Shell, Modal System & Interactive Canvas
-├── lib/
-│   └── FOIATemplate.ts     # Legal Text Template Literals
-├── utils/
-│   └── SeoArticle.tsx      # Expandable Content Module & SEO Schema
-├── types.ts                # TypeScript Interfaces
-├── App.tsx                 # Application Entry
-├── index.tsx               # DOM Rendering
-└── index.html              # HTML Document & Metadata
-```
-
-## 🛠️ Tech Stack
-
-*   **Frontend**: React 19, TypeScript
-*   **Styling**: Tailwind CSS
-*   **Graphics**: HTML5 Canvas API (Custom Particle System)
-*   **Build**: Vite
-
-## 📄 Legal & Compliance
-
-This project includes comprehensive compliance pages (Terms of Service, Privacy Policy, DMCA) accessible via the application interface, adhering to strict transparency requirements.
-
-
-**HSINI MOHAMED**
-*   GitHub: [https://github.com/hsinidev](https://github.com/hsinidev)
-*   Email: hsini.web@gmail.com
-
----
-&copy; 2023 FOIA Request Letter Generator. All Rights Reserved.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
